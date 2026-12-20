@@ -66,7 +66,7 @@
 <a href="https://github.com/kks0488/agent-cards"><img src="https://github.com/kks0488/agent-cards/raw/main/assets/banner.png" alt="agent-cards"></a>
 
 **[agent-cards](https://github.com/kks0488/agent-cards)** | Python | Vikunja CLI<br>
-여러 AI 에이전트가 Vikunja에서 작업 담당자 지정, 마감일, 중간 체크포인트, 완료 근거를 겹치지 않게 관리하도록 돕는 파이썬 표준 라이브러리 기반 명령줄 도구입니다.
+Vikunja에서 마감일, 중간 체크포인트, 완료 근거를 관리하는 파이썬 표준 라이브러리 명령줄 도구입니다. 같은 규칙을 따르는 AI 에이전트끼리 작업 담당자 지정이 겹치지 않게 협력합니다. 기본 6시간이 지나거나 강제 인계하면 담당자가 바뀔 수 있습니다.
 </td>
 </tr>
 <tr>
@@ -80,7 +80,7 @@
 <a href="https://github.com/kks0488/never-miss"><img src="https://github.com/kks0488/never-miss/raw/main/assets/banner.png" alt="never-miss"></a>
 
 **[never-miss](https://github.com/kks0488/never-miss)** | Python | Claude Code hook<br>
-Claude Code에 입력한 지시를 로컬 파일에 원문 그대로 모아 두고, 아직 처리하지 않은 지시를 보여 주는 작은 훅 도구입니다.
+기본 설정에서는 Claude Code에 입력한 지시를 원문 그대로 로컬 파일에 모아 두고, 아직 처리하지 않은 지시를 보여 주는 작은 훅 도구입니다. 정해진 머리말로 시작하는 입력은 건너뛸 수 있습니다.
 </td>
 </tr>
 <tr>
@@ -102,7 +102,7 @@ Claude Code와 Codex CLI 구독 사용률과 주간 사용 속도를 터미널 �
 <a href="https://github.com/kks0488/vibe-claude"><img src="https://github.com/kks0488/vibe-claude/raw/main/assets/banner-ko.png" alt="vibe-claude"></a>
 
 **[vibe-claude](https://github.com/kks0488/vibe-claude)** | Python | Claude Code plugin<br>
-코드를 읽지 않는 사람을 위한 Claude Code 플러그인. 실제 테스트가 실패하면 Claude를 한 번 돌려보내 다시 시험하게 하고, 요청마다 백업하고, "되돌려" 한마디로 복구합니다.
+코드를 읽지 않는 사람을 위한 Claude Code 플러그인. 코드를 바꾼 뒤 통과한 테스트 기록이 없으면 Claude가 한 번 다시 테스트하도록 합니다. 요청마다 5MB 이하 파일을 백업하고, "되돌려" 한마디로 복구합니다. 홈 폴더에서 시작하면 백업과 완료 검사는 하지 않습니다.
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/kks0488/skilladopt"><img src="https://github.com/kks0488/skilladopt/raw/main/assets/banner-ko.png" alt="skilladopt"></a>
@@ -150,7 +150,7 @@ ADHD 친화 흐름 플래너. 머릿속을 쏟아 놓으면 다음 한 걸음만
 <a href="https://github.com/kks0488/vibe-inbox"><img src="https://github.com/kks0488/vibe-inbox/raw/main/assets/banner-ko.png" alt="vibe-inbox"></a>
 
 **[vibe-inbox](https://github.com/kks0488/vibe-inbox)** | Python | Gmail API<br>
-Gmail 정리 도구. AI가 메일 내용을 읽고 알맞은 라벨로 분류하고, 보낸 사람을 학습하고, 슬랙으로 보고합니다.
+Gmail 정리 도구. AI가 메일의 제목, 보낸 사람, 본문 앞부분을 읽고 알맞은 라벨로 분류합니다. 보낸 사람을 학습하고, 슬랙 보고는 필요할 때만 켤 수 있습니다.
 </td>
 </tr>
 <tr>
@@ -163,7 +163,7 @@ Gmail 정리 도구. AI가 메일 내용을 읽고 알맞은 라벨로 분류하
 <td width="50%" valign="top">
 <a href="https://github.com/kks0488/hackathon-calendar"><img src="https://github.com/kks0488/hackathon-calendar/raw/main/assets/banner-ko.png" alt="hackathon-calendar"></a>
 
-**[hackathon-calendar](https://github.com/kks0488/hackathon-calendar)** | Shell | iCalendar<br>
+**[hackathon-calendar](https://github.com/kks0488/hackathon-calendar)** | Python | iCalendar<br>
 해커톤 마감일을 .ics 하나로 Apple과 Google 캘린더에 구독합니다.
 </td>
 </tr>

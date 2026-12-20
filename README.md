@@ -102,7 +102,7 @@ See Claude Code and Codex CLI subscription usage and weekly spending pace in one
 <a href="https://github.com/kks0488/vibe-claude"><img src="https://github.com/kks0488/vibe-claude/raw/main/assets/banner.png" alt="vibe-claude"></a>
 
 **[vibe-claude](https://github.com/kks0488/vibe-claude)** | Python | Claude Code plugin<br>
-Claude is sent back once to retest if a real test fails, every request is backed up, and "undo" restores files. For people who build with AI but don't read code.
+For people who build with AI without reading code. Backs up files up to 5MB per request and restores them with "undo". Sends Claude back once to retest if code changes lack a passing test. Backups and retest checks are skipped when started in the home folder.
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/kks0488/skilladopt"><img src="https://github.com/kks0488/skilladopt/raw/main/assets/banner.png" alt="skilladopt"></a>
@@ -150,7 +150,7 @@ ADHD-friendly flow planner: dump the chaos, then see one clear next step.
 <a href="https://github.com/kks0488/vibe-inbox"><img src="https://github.com/kks0488/vibe-inbox/raw/main/assets/banner.png" alt="vibe-inbox"></a>
 
 **[vibe-inbox](https://github.com/kks0488/vibe-inbox)** | Python | Gmail API<br>
-Gmail organizer: an AI model reads each email and files it into the right label, with sender learning and Slack reports.
+Gmail organizer. An AI model reads each email's subject, sender, and opening text to file it into the right label. Includes sender learning and optional Slack reports.
 </td>
 </tr>
 <tr>
@@ -163,7 +163,7 @@ AI-assisted GitHub trending analyzer that finds repositories matching your stack
 <td width="50%" valign="top">
 <a href="https://github.com/kks0488/hackathon-calendar"><img src="https://github.com/kks0488/hackathon-calendar/raw/main/assets/banner.png" alt="hackathon-calendar"></a>
 
-**[hackathon-calendar](https://github.com/kks0488/hackathon-calendar)** | Shell | iCalendar<br>
+**[hackathon-calendar](https://github.com/kks0488/hackathon-calendar)** | Python | iCalendar<br>
 Subscribe to hackathon deadlines in Apple or Google Calendar from one .ics feed.
 </td>
 </tr>
